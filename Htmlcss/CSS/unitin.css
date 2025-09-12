@@ -1,0 +1,57 @@
+body{
+    background-color: lightpink;
+}
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    font-size: 10px;
+}
+
+#box2{
+    height: 50px;
+    width: 30%;
+    background-color: yellow;
+    margin-left: 10%;
+    font-size: 2em;
+    width: 5em;
+    /* width: 5rem */
+}
+
+/* Rem(Root Em)  isme root tag  html ya body tag ke anusar hi font size ya or sb change hota h  */
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+#box3{
+    background-image: url(photo.jpg);
+    background-size: cover;
+}
+
+#box4{
+    position: relative;
+    top: 20px;
+    left: 10px;
+}
+
+#box5{
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+#box6{
+    position: fixed;
+    top:0;
+}
+
+#box7{
+    position: sticky;
+    left: 20px;
+    top:0;
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Lane Videos 🎥</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+     <audio id="hn" autoplay loop hidden>
+    <source src="instrumental_love.mp3" type="audio/mpeg">
+  </audio>
+
+
+    <div class="videos-container">
+        <!-- Header -->
+        <div class="page-header">
+            <h1 class="page-title">Memory Lane 🎥</h1>
+            <p class="page-subtitle">Our precious moments captured in time</p>
+        </div>
+
+        <!-- Letter Envelope Button -->
+        <div class="envelope-container">
+            <button class="envelope-btn" onclick="goToLetter()">
+                <div class="envelope-icon">💌</div>
+                <div class="envelope-text">A Surprise Letter For You</div>
+                <div class="envelope-sparkles">✨✨✨</div>
+            </button>
+        </div>
+
+        <!-- Videos Grid -->
+        <div class="videos-grid">
+            <div class="video-card" data-video="1">
+                <div class="video-placeholder">
+                    <div class="play-icon">▶️</div>
+                    <div class="video-title">Fun with You</div>
+                </div>
+                <video controls style="display: none;">
+                    <source src="V7.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="video-card" data-video="2">
+                <div class="video-placeholder">
+                    <div class="play-icon">▶️</div>
+                    <div class="video-title">Laughing Together</div>
+                </div>
+                <video controls style="display: none;">
+                    <source src="V2.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="video-card" data-video="3">
+                <div class="video-placeholder">
+                    <div class="play-icon">▶️</div>
+                    <div class="video-title">Sweet Moments</div>
+                </div>
+                <video controls style="display: none;">
+                    <source src="V3.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="video-card" data-video="4">
+                <div class="video-placeholder">
+                    <div class="play-icon">▶️</div>
+                    <div class="video-title">My Love for You</div>
+                </div>
+                <video controls style="display: none;">
+                    <source src="V8.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="video-card" data-video="5">
+                <div class="video-placeholder">
+                    <div class="play-icon">▶️</div>
+                    <div class="video-title">Cuddle Time</div>
+                </div>
+                <video controls style="display: none;">
+                    <source src="V5.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="video-card" data-video="6">
+                <div class="video-placeholder">
+                    <div class="play-icon">▶️</div>
+                    <div class="video-title">Hearts on your biceps</div>
+                </div>
+                <video controls style="display: none;">
+                    <source src="V6.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="page-navigation">
+            <button class="nav-btn back-btn" onclick="goToPhotos()">📸 Back to Photos</button>
+            <button class="nav-btn next-btn" onclick="goToGifts()">Next to Gifts 🎁</button>
+        </div>
+
+        <!-- Floating decorations -->
+        <div class="floating-decorations">
+            <div class="teddy-bear teddy-1">🧸</div>
+            <div class="teddy-bear teddy-2">🧸</div>
+            <div class="heart heart-1">💖</div>
+            <div class="heart heart-2">💕</div>
+        </div>
+    </div>
+
+    <script src="videos.js"></script>
+</body>
+</html>

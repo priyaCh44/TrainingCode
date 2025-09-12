@@ -1,0 +1,102 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Aman! 🎂</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <audio id="Bgm" autoplay loop hidden>
+    <source src="happy-birthday-334876.mp3" type="audio/mpeg">
+  </audio>
+
+
+    <div class="container">
+        <!-- Floating decorations -->
+        <div class="floating-decorations">
+            <div class="teddy-bear teddy-1">🧸</div>
+            <div class="teddy-bear teddy-2">🧸</div>
+            <div class="teddy-bear teddy-3">🧸</div>
+            <div class="teddy-bear teddy-4">🧸</div>
+            <div class="balloon balloon-1">🎈</div>
+            <div class="balloon balloon-2">🎈</div>
+            <div class="balloon balloon-3">🎈</div>
+            <div class="heart heart-1">💖</div>
+            <div class="heart heart-2">💕</div>
+            <div class="heart heart-3">❤️</div>
+            <div class="heart heart-4">💗</div>
+        </div>
+
+        <!-- Birthday Message -->
+        <div class="birthday-message" id="birthdayMessage">
+            <h1 class="main-title">Happy Birthday</h1>
+            <h2 class="name-title">My Love Aman ❤️</h2>
+            <p class="wish-text">Make a wish and blow out the candles! 🕯️</p>
+        </div>
+
+        <!-- Cake with Candles -->
+        <div class="cake-container">
+            <div class="cake">
+                <div class="cake-layer layer-1"></div>
+                <div class="cake-layer layer-2"></div>
+                <div class="cake-emoji">🎂</div>
+                
+                <!-- Candles -->
+                <div class="candles-container">
+                    <div class="candle" data-candle="0">
+                        <div class="candle-stick"></div>
+                        <div class="flame" id="flame-0">🔥</div>
+                        <div class="smoke" id="smoke-0">💨</div>
+                    </div>
+                    <div class="candle" data-candle="1">
+                        <div class="candle-stick"></div>
+                        <div class="flame" id="flame-1">🔥</div>
+                        <div class="smoke" id="smoke-1">💨</div>
+                    </div>
+                    <div class="candle" data-candle="2">
+                        <div class="candle-stick"></div>
+                        <div class="flame" id="flame-2">🔥</div>
+                        <div class="smoke" id="smoke-2">💨</div>
+                    </div>
+                    <div class="candle" data-candle="3">
+                        <div class="candle-stick"></div>
+                        <div class="flame" id="flame-3">🔥</div>
+                        <div class="smoke" id="smoke-3">💨</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-container">
+            <p id="progressText">Candles blown: 0/4</p>
+        </div>
+
+        <!-- Navigation (appears after all candles blown) -->
+        <div class="navigation-container" id="navigationContainer">
+            <div class="celebration-message">
+                <h3>🎉 Wish Made! 🎉</h3>
+                <p>Now let's celebrate with your special memories!</p>
+            </div>
+            
+            <div class="nav-buttons">
+                <button class="nav-btn photos-btn" onclick="goToPhotos()">
+                    📸 View Photos
+                </button>
+                
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

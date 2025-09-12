@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; color: #333; }
+        nav { background: #333; text-align: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; }
+        nav a:hover { text-decoration: underline; }
+        table { width: 80%; margin: 20px auto; border-collapse: collapse; background: white; }
+        table th, table td { padding: 10px; text-align: left; border: 1px solid #ddd; }
+        table th { background: #333; color: white; }
+        table tr:nth-child(even) { background: #f9f9f9; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <h1 style="text-align: center;">Our Products</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Availability</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Smartphone</td><td>Electronics</td><td>$499</td><td>In Stock</td></tr>
+            <tr><td>Laptop</td><td>Electronics</td><td>$999</td><td>Out of Stock</td></tr>
+            <tr><td>Washing Machine</td><td>Home Appliances</td><td>$699</td><td>In Stock</td></tr>
+            <tr><td>Headphones</td><td>Electronics</td><td>$199</td><td>In Stock</td></tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

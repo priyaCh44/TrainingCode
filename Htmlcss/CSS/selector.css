@@ -1,0 +1,44 @@
+body{
+    background-color: black;
+}
+
+button{
+    color:brown;
+    background-color: rgb(0, 30, 128);
+}
+
+
+/* universal selector (*)-- */
+*{
+    color: rgb(160, 124, 95);
+}
+
+
+
+/* Element selector   (h1{})-- */
+h1{
+    color: chartreuse;
+}
+h2{
+    color: rgb(0, 221, 255);
+}
+h3{
+    color: rgb(238, 0, 255);
+}
+
+
+
+/* Id selecttor  ----(#myid{})--- */
+#headingone{
+    color:blueviolet
+}
+
+#headingtwo{
+    color: darkorange;
+}
+
+
+/* Class Selector     (.myclass{}---- */
+.myclass{
+    color: cyan;
+}

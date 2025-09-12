@@ -1,0 +1,13 @@
+.Box{
+    height: 100px;
+    width:100px;
+    color:blueviolet;
+    background-color:darkslategray;
+    text-align: center;
+    border: 2px solid black;
+}
+
+button{
+    color: blanchedalmond;
+    background: blue;
+}

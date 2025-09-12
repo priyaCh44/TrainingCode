@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Lane - Aman's Photos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="gallery-page">
+    <!-- Background Elements -->
+    <div class="floating-hearts"></div>
+    <div class="sparkles"></div>
+    
+    <!-- Rope/Clothesline -->
+    <div class="clothesline">
+        <div class="rope"></div>
+        <div class="rope-shadow"></div>
+    </div>
+    
+
+      <audio id="bgm" autoplay loop hidden>
+    <source src="Tum Ho Mera Pyar Haunted 128 Kbps.mp3" type="audio/mpeg">
+  </audio>
+
+
+    <!-- Gallery Header -->
+    <div class="gallery-header">
+        <h1 class="gallery-title">Our Beautiful Memories 💕</h1>
+        <div class="gallery-controls">
+            <button id="slideshowBtn" class="control-btn">
+                <span class="btn-icon">▶️</span>
+                Start Slideshow
+            </button>
+            <button id="prevBtn" class="control-btn">← Previous</button>
+            <button id="nextBtn" class="control-btn">Next →</button>
+        </div>
+    </div>
+    
+    <!-- Photo Gallery Container -->
+    <div class="photo-gallery-container">
+        <div class="photo-carousel" id="photoCarousel">
+            <!-- Photo 1 -->
+            <div class="hanging-photo active" data-index="0">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W1.jpg" alt="Memory 1" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Happy Birthday Aman ❤️ Tum meri life ka wo chapter ho jo har din beautiful banata hai. Aaj tumhara din hai, aur main chahungi ki tumhari har khushi tum tak aaj double speed se aaye. Tum meri life ka sabse pyara hissa ho, meri prayers ka answer ho… aur main chahti hu ki tum hamesha isi tarah muskaan ke saath rahoge. Tum meri duniya ko roshan karte ho, aur main hamesha tumhare saath rahungi… har birthday, har saal, hamesha 💫"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 2 -->
+            <div class="hanging-photo" data-index="1">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W2.jpg" alt="Memory 2" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Aman, tum meri life ka wo part ho jise chhodne ka mann kabhi nahi karta, chahe kitni bhi ladai ho jaaye. Tumse naraz bhi hoti hu, tumse ladti bhi hu… par tum meri heartbeat ho. Tum meri life me wo comfort ho jahan main chahe ro lu ya hanso, mujhe pata hota hai tum samjhoge. Tum sirf mere partner nahi, tum meri aadat ho… aur tumhare bina main incomplete hu."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 3 -->
+            <div class="hanging-photo" data-index="2">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W3.jpg" alt="Memory 3" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"4 saal ka safar humne ek saath tay kiya hai… aur har saal mujhe tumse aur zyada pyaar hota hai. Main chahe kitni bhi baar tumse lad lu, tum mere liye hamesha important rahoge. Tum meri life me wo insan ho jise main hamesha apne plans me include karti hu, chahe wo mera future ho ya ek chhoti si outing"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 4 -->
+            <div class="hanging-photo" data-index="3">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W4.jpg" alt="Memory 4" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Aman, Happy Birthday 💕 Tum mere dil ka wo corner ho jo sirf tumhare liye reserved hai. Tum meri har chhoti badi khushi ka reason ho. Main chahti hu ki tumhara aaj ka din sirf love, laughter aur tumhari favourite cheezon se bhara ho. Tum meri zindagi ka wo hissa ho jise main kabhi chhod nahi sakti ❤️"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 5 -->
+            <div class="hanging-photo" data-index="4">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W6.jpg" alt="Memory 5" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Tum wo aadat ho jise main chhod nahi sakti. Chahe main tumse kitna bhi gussa ho jaun, ek message tumhara aata hai aur main pighal jaati hu. Tum mere liye sirf ek choice nahi, tum meri zaroorat ho. Tumhare bina main apne din kaise jeeti, main soch bhi nahi sakti."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 6 -->
+            <div class="hanging-photo" data-index="5">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W5.jpg" alt="Memory 6" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Mere liye tum bas ek insan nahi, tum meri safe place ho. Jab duniya samjhane se inkaar kar deti hai, tum hamesha mere liye wahan hote ho. Main tumse hamesha expect karti hu ki tum meri suno… kyunki tum meri life me wo connection ho jo kisi aur se kabhi nahi hua."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 7 -->
+            <div class="hanging-photo" data-index="6">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W7.jpg" alt="Memory 7" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Har photo ke peeche ek kahani hoti hai, par tumhare saath har photo ek ehsaas hai. Tum mere liye sirf boyfriend nahi, tum meri prayers ka result ho, meri life ka wo chapter jo hamesha perfect hai. Tumhari ek muskaan se meri duniya roshan ho jaati hai. 4 saal pehle jo pyaar shuru hua tha, wo aaj bhi utna hi strong hai… shayad aur bhi zyada ❤️"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 8 -->
+            <div class="hanging-photo" data-index="7">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W10.jpg" alt="Memory 8" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Kabhi kabhi lagta hai ki tum meri life ka wo answer ho jo mujhe saari confusion ke baad mila. Tum mere liye safe bhi ho, exciting bhi… comfortable bhi ho, aur surprising bhi. Humne kitni baar socha ki bas ab ho gaya, par ek pal me sab theek ho jaata hai, kyunki tumhe khona main afford hi nahi kar sakti. Tum mere liye wo feeling ho jise main hamesha apne paas rakhna chahti hu."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 9 -->
+            <div class="hanging-photo" data-index="8">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W8.jpg" alt="Memory 9" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Aman, tum mere liye sirf ek din special nahi ho… tum meri poori zindagi ke liye special ho. Tumhare birthday ka matlab mere liye sirf cake, gifts ya wishes nahi… balki ek reminder hai ki tum meri life me aaye aur sab kuch badal diya. Haan, hum ladte hain, roothe rehte hain, kabhi kabhi baatein bigad jaati hain… par tum meri life ka wo hissa ho jise main kabhi lose nahi kar sakti. Aaj tumhara din hai, aur main bas yeh chahti hu ki tumhe meri feelings ka har ek emotion samajh aaye — ki tum meri life ke sabse important insan ho, aur tumhara saath meri sabse badi blessing hai."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 10 -->
+            <div class="hanging-photo" data-index="9">
+                <div class="clothespin clothespin-left"></div>
+                <div class="clothespin clothespin-right"></div>
+                <div class="photo-frame">
+                    <img src="W9.jpg" alt="Memory 10" class="gallery-photo">
+                    <div class="photo-overlay">
+                        <div class="message-content">
+                            <p>"Shayad main tumhare liye perfect nahi hu, aur tum mere liye bhi perfect nahi… par tum meri kahani ka wo part ho jahan main apne aap ko sabse zyada complete feel karti hu. Tumhara birthday mere liye ek celebration se zyada hai, yeh wo din hai jab main shukriya kehna chahti hu ki tum meri life me aaye. Kitni bhi ladai ho, misunderstandings ho… main hamesha tumhe choose karungi. Tum meri comfort, meri strength, meri muskaan… aur meri favourite insan ho. Tum meri prayers ka wo answer ho jise main har saal celebrate karna chahti hu"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slideshow Mode -->
+    <div class="slideshow-mode" id="slideshowMode">
+        <div class="slideshow-container">
+            <div class="slideshow-photo">
+                <img id="slideshowImage" src="/placeholder.svg" alt="Slideshow">
+                <div class="slideshow-message">
+                    <p id="slideshowText"></p>
+                </div>
+            </div>
+            <div class="slideshow-timer">
+                <div class="timer-bar" id="timerBar"></div>
+            </div>
+            <button class="close-slideshow" id="closeSlideshow">✕</button>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <div class="page-navigation">
+        <a href="index.html" class="nav-btn">🏠 Home</a>
+        <a href="videos.html" class="nav-btn">🎥 Next to Memory Lane</a>
+    </div>
+    
+    <script src="gallery.js"></script>
+</body>
+</html>

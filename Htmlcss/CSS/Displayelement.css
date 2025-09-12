@@ -1,0 +1,28 @@
+div{
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+    /* display: none  ,,,,means box hi ht jayega */
+    /* display: visibility ,,,box ke liye only jagah bachti h */
+}
+
+button{
+    background-color: rgb(177, 88, 24);
+}
+
+#div1{
+    background-color: blue;
+
+}
+
+#div2{
+    background-color: darkgreen;
+    
+}
+
+#div3{
+    background-color: red;
+    
+}

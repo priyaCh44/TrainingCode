@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Love Letter For You 💌</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+       <audio id="Bgm" autoplay loop hidden>
+    <source src="Afsos - Anuv Jain.mp3" type="audio/mpeg">
+  </audio>
+
+    <div class="letter-container">
+        <!-- Envelope Animation -->
+        <div class="envelope-animation" id="envelopeAnimation">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap" id="envelopeFlap"></div>
+                <div class="envelope-body"></div>
+                <div class="envelope-question">
+                    <!-- <p>Wanna see the letter? 💕</p> -->
+                    <button class="open-btn" id="openEnvelope">Open Envelope</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Letter Content -->
+        <div class="letter-content" id="letterContent">
+            <div class="letter-paper">
+                <div class="letter-header">
+                    <h2>💌 A Letter From My Heart 💌</h2>
+                    <div class="letter-date">With all my love...</div>
+                </div>
+                
+                <div class="letter-body">
+                    <p class="greeting">My Dearest Aman,</p>
+                    
+                    <p>Happy Birthday to the most amazing person in my life! 🎉 Today is all about celebrating YOU and the incredible joy you bring to my world every single day.</p>
+                    
+                    <p>From the moment you came into my life, everything changed for the better. Your smile lights up my darkest days, your laugh is my favorite sound, and your love is my greatest treasure. You make ordinary moments feel magical just by being there.</p>
+                    
+                    <p>I love how you make me laugh until my stomach hurts, how you hold me when I need comfort, and how you believe in me even when I don't believe in myself. You're not just my love, you're my best friend, my partner in all adventures, and my home.</p>
+                    
+                    <p>On this special day, I want you to know that you deserve all the happiness in the world. You deserve every dream to come true, every wish to be granted, and every day to be filled with love and laughter.</p>
+                    
+                    <p>Thank you for being the most wonderful boyfriend, for loving me unconditionally, and for making every day feel like a celebration. I can't wait to create more beautiful memories with you.</p>
+                    
+                    <p>Here's to another year of your amazing life, and to many more birthdays we'll celebrate together! 🎂✨</p>
+                    
+                    <p class="closing">Forever and always yours,<br>
+                    <span class="signature">Your Pyari Riya 💕</span></p>
+                </div>
+                
+                <div class="letter-footer">
+                    <div class="hearts-decoration">💖 💕 ❤️ 💗 💖</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="page-navigation" id="letterNavigation">
+            <button class="nav-btn back-btn" onclick="goToVideos()">🎥 Back to Videos</button>
+            <button class="nav-btn next-btn" onclick="goToGifts()">Next to Gifts 🎁</button>
+        </div>
+
+        <!-- Floating hearts -->
+        <div class="floating-hearts" id="floatingHearts"></div>
+    </div>
+
+    <script src="letter.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

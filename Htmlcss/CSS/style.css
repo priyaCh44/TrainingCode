@@ -1,0 +1,47 @@
+#box {
+    color: chartreuse;
+    background-color: crimson;
+}
+#heading {
+   color: red;
+   background-color: yellow;
+}
+button{
+    background-color: black;
+    color:white;
+}
+
+p{
+    text-align : left;
+    font-weight:700;
+    font-family: arial;
+}
+pre{
+    text-align : left;
+    font-weight:800;
+    font-family:serif;
+}
+
+h1{ 
+    background-color: palevioletred;
+    text-align: center;
+    text-decoration: underline;
+}
+
+#one{
+    font-size: 20px;
+    background-color: brown;
+    color: darkgrey;
+    line-height: 25px;
+    text-decoration: uppercase;
+}
+
+#two{
+    font-size: 9px;
+
+}
+
+#three{
+    font-size: 10pxpx;
+
+}
